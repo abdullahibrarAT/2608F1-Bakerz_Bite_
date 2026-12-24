@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bakerz Bite bakery and cafe">
+    <title>Bakerz Bite | Pastries</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .view {
+            display: block;
+            animation: fadeIn .4s ease
+        }
+
+        .main-nav .nav-link.active {
+            color: var(--gold-light)
+        }
+
+        .page-products-grid {
+            padding-top: 0
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <a aria-label="Bakerz Bite home" class="brand" href="index.html"><span class="brand-mark">B</span><span>Bakerz
+                <b>Bite</b><small>BAKERY &amp; CAFÉ</small></span></a>
+        <nav aria-label="Main navigation" class="main-nav" id="mainNav"><a class="nav-link" href="index.html">Home</a><a
+                class="nav-link" href="products.html">Products</a><a class="nav-link" href="cakes.html">Cakes</a><a
+                class="nav-link active" href="pastries.html">Pastries</a><a class="nav-link"
+                href="cookies-pies.html">Cookies &amp; Pies</a><a class="nav-link"
+                href="merchandise.html">Merchandise</a><a class="nav-link" href="offers.html">Offers</a><a
+                class="nav-link" href="gallery.html">Gallery</a><a class="nav-link" href="about.html">About</a><a
+                class="nav-link" href="contact.html">Contact</a></nav>
+        <div class="header-right"><span class="visitor-pill">👁 <span id="visitorCount">1</span></span><button
+                aria-label="Open menu" class="menu-toggle" id="menuToggle">☰</button><a class="header-order"
+                href="products.html">Order Now <span>↗</span></a></div>
+    </header>
+    <main>
+        <section class="view" data-title="Our Products" id="products">
+            <div class="page-hero"><span class="eyebrow light">OUR BAKERY COLLECTION</span>
+                <h1>Flaky, buttery and freshly baked.</h1>
+                <p>Explore our freshly baked pastries.</p>
+            </div>
+            <section class="section-wrap">
+                <div class="product-grid" id="categoryProductsGrid"></div>
+            </section>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-top"><a class="brand footer-brand" href="index.html"><span
+                    class="brand-mark">B</span><span>Bakerz <b>Bite</b><small>BAKERY &amp; CAFÉ</small></span></a>
+            <p>Where smiles are served daily.<br />Freshly baked, made for you.</p>
+            <div class="footer-links"><a href="faq.html">FAQ</a><a href="feedback.html">Feedback</a><a
+                    href="sitemap.html">Sitemap</a><a href="contact.html">Contact</a></div>
+        </div>
+        <div class="footer-bottom"><span>© <span id="yearNow"></span> Bakerz Bite. 
+                </span><span>Made with care &amp; a little flour ✦</span></div>
+    </footer>
+    <div class="ticker"><span class="ticker-label">BAKERZ BITE LIVE</span>
+        <div class="ticker-track"><span id="tickerText">Loading local date, time and location...</span><span
+                class="ticker-separator">✦</span><span>FRESHLY BAKED · MADE WITH LOVE · SERVED DAILY</span></div>
+    </div>
+    <div aria-hidden="true" class="modal-backdrop" id="productModal">
+        <div aria-labelledby="modalTitle" aria-modal="true" class="product-modal" role="dialog"><button
+                aria-label="Close product details" class="modal-close" id="modalClose">×</button>
+            <div class="modal-image"><img alt="" id="modalImage" src="" /></div>
+            <div class="modal-info"><span class="eyebrow" id="modalCategory"></span>
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+                <div class="modal-price" id="modalPrice"></div>
+                <h4>Ingredients</h4>
+                <p class="ingredients" id="modalIngredients"></p><button class="btn btn-dark" id="modalOrder">I'm
+                    interested <span>↗</span></button>
+            </div>
+        </div>
+    </div>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

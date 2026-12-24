@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bakerz Bite bakery and cafe">
+    <title>Bakerz Bite | About Us</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .view {
+            display: block;
+            animation: fadeIn .4s ease
+        }
+
+        .main-nav .nav-link.active {
+            color: var(--gold-light)
+        }
+
+        .page-products-grid {
+            padding-top: 0
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <a aria-label="Bakerz Bite home" class="brand" href="index.html"><span class="brand-mark">B</span><span>Bakerz
+                <b>Bite</b><small>BAKERY &amp; CAFÉ</small></span></a>
+        <nav aria-label="Main navigation" class="main-nav" id="mainNav"><a class="nav-link" href="index.html">Home</a><a
+                class="nav-link" href="products.html">Products</a><a class="nav-link" href="cakes.html">Cakes</a><a
+                class="nav-link" href="pastries.html">Pastries</a><a class="nav-link" href="cookies-pies.html">Cookies
+                &amp; Pies</a><a class="nav-link" href="merchandise.html">Merchandise</a><a class="nav-link"
+                href="offers.html">Offers</a><a class="nav-link" href="gallery.html">Gallery</a><a
+                class="nav-link active" href="about.html">About</a><a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+        <div class="header-right"><span class="visitor-pill">👁 <span id="visitorCount">1</span></span><button
+                aria-label="Open menu" class="menu-toggle" id="menuToggle">☰</button><a class="header-order"
+                href="products.html">Order Now <span>↗</span></a></div>
+    </header>
+    <main>
+        <section class="view" data-title="About Us" id="about">
+            
+            <div class="page-hero about-hero"><span class="eyebrow light">A STORY BAKED WITH LOVE</span>
+                <h1>More than a bakery.<br /><em>A happy place.</em></h1>
+                <p>Where smiles are served daily.</p>
+            </div>
+            <section class="section-wrap about-layout">
+                <div class="about-image"><img alt="Baker preparing fresh dough"
+                        src= "images/Chocolate Chip Cookies.jfif"
+ /></div>
+                <div class="about-text"><span class="eyebrow">HELLO, FROM OUR OVEN</span>
+                    <h2>We bake happiness<br />into <em>every bite.</em></h2>
+                    <p>Since our beginning, Bakerz Bite has been about bringing people together through the simple joy
+                        of good food. Our bakery creates a wide variety of fresh baked goods, from artisan pastries and
+                        gourmet cakes to cookies, pies and handcrafted beverages.</p>
+                    <p>We take pride in using carefully selected ingredients. Real butter, fresh cream and quality flour
+                        are at the heart of our recipes. We treat our customers like family and make every order with
+                        care.</p>
+                    <blockquote>“Where smiles are served daily.”</blockquote>
+                </div>
+            </section>
+            <section class="values-band">
+                <div><b>01</b>
+                    <h3>Freshness first</h3>
+                    <p>Made fresh in-store every day.</p>
+                </div>
+                <div><b>02</b>
+                    <h3>Quality always</h3>
+                    <p>Thoughtful ingredients, delicious results.</p>
+                </div>
+                <div><b>03</b>
+                    <h3>Made for sharing</h3>
+                    <p>Little moments made sweeter together.</p>
+                </div>
+            </section>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-top"><a class="brand footer-brand" href="index.html"><span
+                    class="brand-mark">B</span><span>Bakerz <b>Bite</b><small>BAKERY &amp; CAFÉ</small></span></a>
+            <p>Where smiles are served daily.<br />Freshly baked, made for you.</p>
+            <div class="footer-links"><a href="faq.html">FAQ</a><a href="feedback.html">Feedback</a><a
+                    href="sitemap.html">Sitemap</a><a href="contact.html">Contact</a></div>
+        </div>
+        <div class="footer-bottom"><span>© <span id="yearNow"></span> Bakerz Bite.</span><span>Made with care &amp; a little flour ✦</span></div>
+    </footer>
+    <div class="ticker"><span class="ticker-label">BAKERZ BITE LIVE</span>
+        <div class="ticker-track"><span id="tickerText">Loading local date, time and location...</span><span
+                class="ticker-separator">✦</span><span>FRESHLY BAKED · MADE WITH LOVE · SERVED DAILY</span></div>
+    </div>
+    <div aria-hidden="true" class="modal-backdrop" id="productModal">
+        <div aria-labelledby="modalTitle" aria-modal="true" class="product-modal" role="dialog"><button
+                aria-label="Close product details" class="modal-close" id="modalClose">×</button>
+            <div class="modal-image"><img alt="" id="modalImage" src="" /></div>
+            <div class="modal-info"><span class="eyebrow" id="modalCategory"></span>
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+                <div class="modal-price" id="modalPrice"></div>
+                <h4>Ingredients</h4>
+                <p class="ingredients" id="modalIngredients"></p><button class="btn btn-dark" id="modalOrder">I'm
+                    interested <span>↗</span></button>
+            </div>
+        </div>
+    </div>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

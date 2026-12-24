@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Honey Almond Cake",
+    "category": "Cakes",
+    "price": 1450,
+    "tag": "BEST SELLER",
+    "description": "Soft vanilla sponge layered with silky honey cream and toasted almonds.",
+    "ingredients": "Wheat flour, eggs, butter, fresh cream, honey, almonds, sugar, vanilla."
+  },
+  {
+    "id": 5,
+    "name": "Butter Croissant",
+    "category": "Pastries",
+    "price": 320,
+    "tag": "FRESH DAILY",
+    "description": "Golden, flaky layers made with real butter and baked until crisp.",
+    "ingredients": "Wheat flour, butter, milk, yeast, sugar, salt."
+  },
+  {
+    "id": 9,
+    "name": "Choco Chip Cookies",
+    "category": "Cookies",
+    "price": 280,
+    "tag": "BEST SELLER",
+    "description": "Golden cookies with crisp edges, soft centres and chocolate chips.",
+    "ingredients": "Wheat flour, butter, brown sugar, eggs, chocolate chips, vanilla."
+  },
+  {
+    "id": 13,
+    "name": "Apple Crumble Pie",
+    "category": "Pies",
+    "price": 680,
+    "tag": "HOUSE FAVOURITE",
+    "description": "Tender cinnamon apples under a golden buttery crumble topping.",
+    "ingredients": "Apples, wheat flour, butter, cinnamon, brown sugar, lemon."
+  }
+]

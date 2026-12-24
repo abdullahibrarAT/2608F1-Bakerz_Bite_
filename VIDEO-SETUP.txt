@@ -1,0 +1,17 @@
+BACKGROUND VIDEO SETUP
+
+The Home page hero has an autoplay, muted and looping video source from a free
+Pexels bakery clip. It also has a poster image fallback.
+
+Pexels source page:
+https://www.pexels.com/video/close-up-view-of-pastry-in-bakery-13078815/
+
+For a fully offline copy:
+1. Download the free MP4 from the Pexels page above.
+2. Create/use the folder: assets/video/
+3. Save the MP4 as: bakery-bg.mp4
+4. In index.html, inside <video class="hero-video"> add this as the FIRST source:
+   <source src="assets/video/bakery-bg.mp4" type="video/mp4">
+5. Keep the existing online source as the backup.
+
+Autoplay is muted because browsers normally block autoplay with sound.
